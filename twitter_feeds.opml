@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+    <head>
+        <title>VibeFeed Twitter Subscriptions</title>
+        <dateCreated>Wed, 03 Dec 2025 20:02:02 </dateCreated>
+    </head>
+    <body>
+        <outline text="Twitter Media (VibeFeed)" title="Twitter Media (VibeFeed)">
+            <outline type="rss" text="siromitu_hi" title="siromitu_hi" xmlUrl="http://localhost:1200/twitter/media/siromitu_hi" htmlUrl="https://x.com/siromitu_hi"/>
+            <outline type="rss" text="___o0oq" title="___o0oq" xmlUrl="http://localhost:1200/twitter/media/___o0oq" htmlUrl="https://x.com/___o0oq"/>
+        </outline>
+    </body>
+</opml>

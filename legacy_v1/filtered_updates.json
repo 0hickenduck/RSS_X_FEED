@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Test Site A",
+    "url": "https://example.com/a",
+    "time": "2025-12-03T14:05:00",
+    "keyword": "",
+    "content_snippet": "This is a release note about a new dormitory application for students.",
+    "content_full": "This is a release note about a new dormitory application for students. Details: apply before deadline.",
+    "matched_keywords": [
+      "application",
+      "dormitory",
+      "release"
+    ]
+  }
+]

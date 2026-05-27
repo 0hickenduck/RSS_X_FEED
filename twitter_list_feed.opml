@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+    <head>
+        <title>VibeFeed Twitter List</title>
+        <dateCreated>Thu, 05 Dec 2025 02:11:00 +0900</dateCreated>
+    </head>
+    <body>
+        <outline text="Twitter List (VibeFeed)" title="Twitter List (VibeFeed)">
+            <outline type="rss" text="VibeFeed Art List" title="VibeFeed Art List" xmlUrl="http://localhost:12000/twitter/list/1996620102326996995?media=1&amp;limit=50" htmlUrl="https://x.com/i/lists/1996620102326996995"/>
+        </outline>
+    </body>
+</opml>

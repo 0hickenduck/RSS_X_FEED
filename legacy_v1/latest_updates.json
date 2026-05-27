@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Test Site A",
+    "url": "https://example.com/a",
+    "time": "2025-12-03T14:05:00",
+    "keyword": "",
+    "content_snippet": "This is a release note about a new dormitory application for students.",
+    "content_full": "This is a release note about a new dormitory application for students. Details: apply before deadline."
+  },
+  {
+    "name": "Test Site B",
+    "url": "https://example.com/b",
+    "time": "2025-12-03T14:06:00",
+    "keyword": "",
+    "content_snippet": "General update without keywords.",
+    "content_full": "General update without keywords."
+  }
+]
